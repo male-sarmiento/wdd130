@@ -279,6 +279,8 @@ legend {
 }
 
 .trip-card {
+    display: flex;
+    flex-direction: column;
     padding: 1rem;
     background-color: var(--light-color);
     border: 1px solid var(--border-color);
@@ -303,6 +305,7 @@ legend {
 
 .trip-card ul {
     padding-left: 1.2rem;
+    margin-top: auto;
 }
 
 .trip-card li {
