@@ -39,7 +39,7 @@ h2 {
     margin-bottom: 0.5rem;
 }
 
-/* ===== Header: CSS Grid (logo | navigation) ===== */
+/* Header: CSS Grid (logo | navigation) */
 header {
     display: grid;
     grid-template-columns: 100px 1fr;
@@ -49,7 +49,7 @@ header {
     border-bottom: 4px solid var(--accent-color);
 }
 
-/* ===== Header nav: CSS Flex ===== */
+/* Header nav: CSS Flex */
 header nav {
     display: flex;
     justify-content: flex-end;
@@ -69,7 +69,7 @@ header nav a:hover {
     color: var(--light-color);
 }
 
-/* ===== Hero: text and article on top of the image ===== */
+/* Hero: text and article on top of the image */
 .hero {
     position: relative;
     margin: 1rem;
@@ -107,7 +107,7 @@ header nav a:hover {
     margin-left: 1rem;
 }
 
-/* ===== Sections ===== */
+/* Sections */
 section {
     margin: 1rem;
     padding: 1rem;
@@ -132,7 +132,8 @@ section {
 
 .history h2,
 .adventures h2,
-.employees h2 {
+.employees h2,
+.trip-grid h2 {
     grid-column: 1 / -1;
 }
 
@@ -144,7 +145,7 @@ figcaption {
     font-size: 0.9rem;
 }
 
-/* ===== Footer: content left, social icons right ===== */
+/* Footer: content left, social icons right */
 footer {
     display: flex;
     justify-content: space-between;
@@ -168,7 +169,7 @@ footer {
     width: 40px;
 }
 
-/* ===== Contact page ===== */
+/* Contact page */
 .company-info {
     margin: 1.5rem 1rem 1rem;
     text-align: center;
@@ -258,3 +259,128 @@ legend {
     width: 150px;
     border-radius: 50%;
 }
+
+
+/* Trips page */
+
+.trips-intro {
+    text-align: center;
+    padding: 2rem;
+}
+
+.trips-intro h1 {
+    font-size: 2rem;
+}
+
+.trip-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.trip-card {
+    padding: 1rem;
+    background-color: var(--light-color);
+    border: 1px solid var(--border-color);
+}
+
+.trip-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    margin-bottom: 0.75rem;
+}
+
+.trip-card h3 {
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 0.75rem;
+}
+
+.trip-card p {
+    margin-bottom: 1rem;
+}
+
+.trip-card ul {
+    padding-left: 1.2rem;
+}
+
+.trip-card li {
+    margin-bottom: 0.4rem;
+}
+
+/* Trips comparison table*/
+
+.trips-table-wrap {
+    overflow-x: auto;
+}
+
+.trips-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--light-color);
+}
+
+.trips-table th,
+.trips-table td {
+    padding: 0.9rem;
+    border: 1px solid var(--border-color);
+    text-align: center;
+}
+
+.trips-table th {
+    background-color: var(--primary-color);
+    color: var(--light-color);
+}
+
+.trips-table tbody tr:nth-child(even) {
+    background-color: var(--secondary-color);
+}
+
+/* Call to Action */
+
+.trips-cta {
+    text-align: center;
+    padding: 2rem;
+}
+
+.cta-button {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.75rem 1.5rem;
+    background-color: var(--primary-color);
+    color: var(--light-color);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+.cta-button:hover {
+    background-color: var(--text-color);
+    color: var(--light-color);
+}
+
+/*Responsive design */
+
+@media screen and (max-width: 700px) {
+    .trip-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .trips-table th,
+    .trips-table td {
+        padding: 0.5rem;
+        font-size: 0.85rem;
+    }
+
+    header {
+        grid-template-columns: 1fr;
+        justify-items: center;
+    }
+
+    header nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
