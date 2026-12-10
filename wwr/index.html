@@ -20,14 +20,85 @@
             <a href="contact.html">Contact Us</a>
         </nav>
     </header>
-
+        
     <main>
-        <div class="hero">
-            <img src="images/hero-banner.svg" alt="River canyon with a raft going down the rapids" width="1000" height="400">
-            <h1>White Water Rafting</h1>
+
+    <!-- Hero Section -->
+    <div class="hero">
+        <img src="images/hero-rafting-river.webp"
+            alt="Turquoise river with several rafting boats surrounded by rocky canyon shores"
+            width="1500" height="600">
+
+        <h1>Discover the Adventure of a Lifetime</h1>
+
+        <a href="trips.html" class="cta-button hero-button">
+            Explore Our Trips
+        </a>
+    </div>
+
+    <!-- Purpose and Experiences Grid -->
+    <section class="home-grid">
+        <h2>More Than Just Rafting</h2>
+
+        <article class="home-feature">
+            <img src="images/grid-guides.webp"
+                alt="Experienced rafting guides helping a group navigate river rapids"
+                width="900" height="602">
+
+            <div>
+                <h3>Safety and Professional Guides</h3>
+                <p>
+                    Your safety is our priority. Our experienced guides
+                    provide professional support, safety equipment, and
+                    guidance to make every rafting adventure enjoyable.
+                </p>
+            </div>
+        </article>
+
+        <article class="home-feature">
+            <img src="images/grid-calm-trip.webp"
+                alt="Rafting boats exploring a beautiful turquoise river surrounded by rocky landscapes"
+                width="900" height="600">
+
+            <div>
+                <h3>Explore Nature and Adventure</h3>
+                <p>
+                    Discover beautiful river landscapes, enjoy outdoor
+                    activities, and create unforgettable memories with
+                    family and friends. We offer experiences for different
+                    adventure levels.
+                </p>
+            </div>
+        </article>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="newsletter-content">
+            <h2>Stay Connected with Our Adventures!</h2>
+            <p>
+                Subscribe to our newsletter to receive exciting updates,
+                special offers, and news about our upcoming rafting trips.
+            </p>
         </div>
 
-            </main>
+        <form class="newsletter-form" action="#" method="get">
+            <h3>Join Our Newsletter</h3>
+
+            <label for="newsletter-name">Full Name:</label>
+            <input type="text" id="newsletter-name"
+                name="name" placeholder="Enter your name" required>
+
+            <label for="newsletter-email">Email Address:</label>
+            <input type="email" id="newsletter-email"
+                name="email" placeholder="Enter your email" required>
+
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+
+    </main>
+
 
     <footer>
         <p>&copy; 2026 White Water Rafting | Maria Sarmiento | WDD 130</p>
