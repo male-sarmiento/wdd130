@@ -432,16 +432,20 @@ legend {
 }
 
 /* Alternate the image and text positions */
-.home-feature:nth-of-type(3) img {
+.home-feature:nth-of-type(2) img {
     grid-column: 2;
     grid-row: 1;
 }
 
-.home-feature:nth-of-type(3) div {
+.home-feature:nth-of-type(2) div {
     grid-column: 1;
     grid-row: 1;
 }
-
+.home-feature:nth-of-type(2) img,
+.home-feature:nth-of-type(2) div {
+    grid-column: 1;
+    grid-row: auto;
+}
 /* Newsletter section */
 .newsletter-section {
     display: grid;
